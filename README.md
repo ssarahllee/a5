@@ -18,6 +18,8 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
    https://angular.dev/cli/new
+   https://angular.dev/cli/generate/component
+   https://angular.dev/tutorials/learn-angular/14-routerLink
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
