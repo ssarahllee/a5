@@ -17,6 +17,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 3. How long, in hours, did it take you to complete this assignment?
 
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
+   https://angular.dev/cli/new
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
