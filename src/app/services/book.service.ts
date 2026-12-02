@@ -14,6 +14,7 @@ export class BookService {
 
   constructor(private http: HttpClient) {
     this.loadLibrary();
+    this.loadSearch();
   }
 
   searchBooks(searchString: string, searchCategory: string) {
@@ -74,5 +75,21 @@ export class BookService {
     localStorage.setItem('searchString', this.searchString);
     localStorage.setItem('searchCategory', this.searchCategory);
     localStorage.setItem('searchResults', JSON.stringify(this.books));
+  }
+
+  loadSearch() {
+    const savedString = localStorage.getItem('searchString');
+    const savedCategory = localStorage.getItem('searchCategory');
+    const savedResults = localStorage.getItem('searchResults');
+
+    if (savedString != null) {
+      this.searchString = savedString;
+    }
+    if (savedCategory != null) {
+      this.searchCategory = savedCategory;
+    }
+    if (savedResults != null) {
+      this.books = JSON.parse(savedResults);
+    }
   }
 }

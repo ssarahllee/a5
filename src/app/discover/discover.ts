@@ -19,6 +19,7 @@ export class Discover {
         .searchBooks(this.bookService.searchString, this.bookService.searchCategory)
         .subscribe((response) => {
           this.bookService.books = response.docs;
+          this.bookService.saveSearch();
         });
     }
   }
