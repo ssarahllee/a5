@@ -69,4 +69,10 @@ export class BookService {
     book.status = status;
     this.saveLibrary();
   }
+
+  saveSearch() {
+    localStorage.setItem('searchString', this.searchString);
+    localStorage.setItem('searchCategory', this.searchCategory);
+    localStorage.setItem('searchResults', JSON.stringify(this.books));
+  }
 }
