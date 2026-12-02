@@ -20,6 +20,10 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
    https://angular.dev/cli/new
    https://angular.dev/cli/generate/component
    https://angular.dev/tutorials/learn-angular/14-routerLink
+   https://openlibrary.org/dev/docs/api/search
+   https://www.typescriptlang.org/docs/handbook/2/objects.html
+   https://angular.dev/guide/http/setup
+   https://angular.dev/guide/http/making-requests
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
