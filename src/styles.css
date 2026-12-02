@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Lora', serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+button,
+input,
+select {
+  font-family: 'DM Sans', sans-serif;
+}

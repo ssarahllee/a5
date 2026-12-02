@@ -29,6 +29,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
    https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
    https://developer.mozilla.org/en-US/docs/Web/API/Storage/setItem
    https://angular.dev/api/forms/NgModel
+   https://fonts.google.com/selection/embed
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
@@ -51,6 +52,8 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 ### Part 1: Styling
 
 7. In a couple of sentences, describe what **styling** you applied to your app to differentiate it from your framework's default components. Make sure to point out your colors, font, and other CSS property.
+
+- font: Lora for website name, page headings, and book titles. DM Sans for text, navigation, buttons, text inputs, and dropdowns
 
 ### Part 2: Basic features
 
