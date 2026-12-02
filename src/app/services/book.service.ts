@@ -42,6 +42,16 @@ export class BookService {
     return false;
   }
 
+  removeBook(book: Book) {
+    for (let i = 0; i < this.savedBooks.length; i++) {
+      // match the book being removed
+      if (this.savedBooks[i].key == book.key) {
+        this.savedBooks.splice(i, 1);
+        return;
+      }
+    }
+  }
+
   saveLibrary() {
     localStorage.setItem('savedBooks', JSON.stringify(this.savedBooks));
   }

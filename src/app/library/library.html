@@ -7,4 +7,5 @@
 
 @for (book of bookService.savedBooks; track book.key) {
   <app-book-card [book]="book"></app-book-card>
+  <button (click)="bookService.removeBook(book)">Remove from Library</button>
 }
