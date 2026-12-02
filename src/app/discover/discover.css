@@ -1,0 +1,18 @@
+input {
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+}
+
+.book {
+  margin-top: 20px;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.book img {
+  width: 100px;
+}

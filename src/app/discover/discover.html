@@ -1,2 +1,33 @@
 <h2>Discover Books</h2>
 <p>Find your next favorite book on your reading list!</p>
+
+<label for="search">Search by book title</label>
+
+<input id="search" type="text" placeholder="Enter a book title" [(ngModel)]="searchString" />
+
+<button (click)="search()">Search</button>
+
+@for (book of books; track book.key) {
+  <div class="book">
+    @if (book.cover_i) {
+      <img
+        [src]="'https://covers.openlibrary.org/b/id/' + book.cover_i + '-M.jpg'"
+        [alt]="book.title + ' book cover'"
+      />
+    }
+
+    <h3>{{ book.title }}</h3>
+
+    @if (book.author_name) {
+      <p>Authors:</p>
+
+      @for (author of book.author_name; track $index) {
+        <p>{{ author }}</p>
+      }
+    }
+
+    @if (book.first_publish_year) {
+      <p>Published: {{ book.first_publish_year }}</p>
+    }
+  </div>
+}
