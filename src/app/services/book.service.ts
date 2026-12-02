@@ -9,9 +9,12 @@ export class BookService {
   searchString: string = '';
   searchCategory: string = 'title';
   books: Book[] = [];
+  savedBooks: Book[] = [];
   private apiUrl = 'https://openlibrary.org/search.json';
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient) {
+    this.loadLibrary();
+  }
 
   searchBooks(searchString: string, searchCategory: string) {
     return this.http.get<{ docs: Book[] }>(this.apiUrl, {
@@ -21,5 +24,31 @@ export class BookService {
         limit: 20,
       },
     });
+  }
+
+  addBook(book: Book) {
+    if (this.isBookSaved(book) == false) {
+      // check whether book already exists before adding
+      this.savedBooks.push(book);
+    }
+  }
+
+  isBookSaved(book: Book) {
+    for (let savedBook of this.savedBooks) {
+      if (savedBook.key == book.key) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  saveLibrary() {
+    localStorage.setItem('savedBooks', JSON.stringify(this.savedBooks));
+  }
+  loadLibrary() {
+    const savedData = localStorage.getItem('savedBooks');
+    if (savedData != null) {
+      this.savedBooks = JSON.parse(savedData);
+    }
   }
 }

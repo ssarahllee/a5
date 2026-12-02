@@ -1,2 +1,10 @@
 <h2>My Library</h2>
 <p>Keep track of your reading journey!</p>
+
+@if (bookService.savedBooks.length == 0) {
+  <p>You haven't added any books yet.</p>
+}
+
+@for (book of bookService.savedBooks; track book.key) {
+  <app-book-card [book]="book"></app-book-card>
+}
