@@ -6,14 +6,17 @@ import { Book } from '../models/book';
   providedIn: 'root',
 })
 export class BookService {
+  searchString: string = '';
+  searchCategory: string = 'title';
+  books: Book[] = [];
   private apiUrl = 'https://openlibrary.org/search.json';
 
   constructor(private http: HttpClient) {}
 
-  searchBooks(searchString: string) {
+  searchBooks(searchString: string, searchCategory: string) {
     return this.http.get<{ docs: Book[] }>(this.apiUrl, {
       params: {
-        title: searchString,
+        [searchCategory]: searchString,
         fields: 'key,title,author_name,cover_i,first_publish_year',
         limit: 20,
       },

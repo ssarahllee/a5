@@ -1,1 +1,22 @@
-<p>book-card works!</p>
+<div class="book">
+  @if (book.cover_i) {
+    <img
+      [src]="'https://covers.openlibrary.org/b/id/' + book.cover_i + '-M.jpg'"
+      [alt]="book.title + ' book cover'"
+    />
+  }
+
+  <h3>{{ book.title }}</h3>
+
+  @if (book.author_name) {
+    <p>Authors:</p>
+
+    @for (author of book.author_name; track $index) {
+      <p>{{ author }}</p>
+    }
+  }
+
+  @if (book.first_publish_year) {
+    <p>Published: {{ book.first_publish_year }}</p>
+  }
+</div>

@@ -24,6 +24,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
    https://www.typescriptlang.org/docs/handbook/2/objects.html
    https://angular.dev/guide/http/setup
    https://angular.dev/guide/http/making-requests
+   https://www.w3schools.com/jsref/prop_win_localstorage.asp
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
@@ -53,6 +54,8 @@ In a couple of sentences each, describe your app's ...
 
 8. re-usable components.
 
+- book card
+
 9. pages.
 
 10. interactive feature(s).
@@ -64,3 +67,5 @@ In a couple of sentences each, describe your app's ...
 ### Part 4: Design & accessibility
 
 12. In about a paragraph, describe the design or accessibility principle that your app demonstrates, making sure to justify both **WHY that principle mattered** to prioritize for your app specifically, and HOW that principle is demonstrated in your app's functionality.
+
+- preserving search results when navigating between pages, to prevent users from losing their browsing progress
