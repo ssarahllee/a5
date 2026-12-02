@@ -26,6 +26,9 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
    https://angular.dev/guide/http/making-requests
    https://www.w3schools.com/jsref/prop_win_localstorage.asp
    https://www.w3schools.com/tags/att_button_disabled.asp
+   https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+   https://developer.mozilla.org/en-US/docs/Web/API/Storage/setItem
+   https://angular.dev/api/forms/NgModel
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 

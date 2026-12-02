@@ -6,6 +6,16 @@
 }
 
 @for (book of bookService.savedBooks; track book.key) {
-  <app-book-card [book]="book"></app-book-card>
-  <button (click)="bookService.removeBook(book)">Remove from Library</button>
+  <div>
+    <app-book-card [book]="book"></app-book-card>
+    <label>
+      Reading Status:
+      <select [(ngModel)]="book.status" (ngModelChange)="bookService.updateStatus(book, $event)">
+        <option value="Want to Read">Want to Read</option>
+        <option value="Currently Reading">Currently Reading</option>
+        <option value="FInished">Finished</option>
+      </select>
+    </label>
+    <button (click)="bookService.removeBook(book)">Remove from Library</button>
+  </div>
 }

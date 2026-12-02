@@ -27,9 +27,11 @@ export class BookService {
   }
 
   addBook(book: Book) {
+    // check whether book already exists before adding
     if (this.isBookSaved(book) == false) {
-      // check whether book already exists before adding
+      book.status = 'Want to Read';
       this.savedBooks.push(book);
+      this.saveLibrary();
     }
   }
 
@@ -47,6 +49,7 @@ export class BookService {
       // match the book being removed
       if (this.savedBooks[i].key == book.key) {
         this.savedBooks.splice(i, 1);
+        this.saveLibrary();
         return;
       }
     }
@@ -60,5 +63,10 @@ export class BookService {
     if (savedData != null) {
       this.savedBooks = JSON.parse(savedData);
     }
+  }
+
+  updateStatus(book: Book, status: string) {
+    book.status = status;
+    this.saveLibrary();
   }
 }
