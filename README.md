@@ -30,6 +30,8 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
    https://developer.mozilla.org/en-US/docs/Web/API/Storage/setItem
    https://angular.dev/api/forms/NgModel
    https://fonts.google.com/selection/embed
+   https://www.w3schools.com/css/css3_flexbox_container.asp
+   https://angular.dev/api/router/RouterLinkActive
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 

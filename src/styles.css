@@ -1,3 +1,40 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd6c8;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #365443;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #756d60;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px;
+}
+
+nav a:hover {
+  color: #23362b;
+}
+
+nav a.active {
+  color: #365443;
+  font-weight: 700;
+  border-bottom: 2px solid #365443;
+}
+
 body {
   font-family: 'DM Sans', sans-serif;
   font-optical-sizing: auto;
@@ -14,8 +51,31 @@ h3 {
   font-style: normal;
 }
 
-button,
 input,
 select {
   font-family: 'DM Sans', sans-serif;
+  background-color: white;
+  color: #23362b;
+  border: 1px solid #ddd6c8;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+button {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #3c604c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+}
+
+button:hover {
+  background-color: #23362b;
+}
+
+button:disabled {
+  background-color: #e2e6e0;
+  color: #55675b;
+  cursor: default;
 }
