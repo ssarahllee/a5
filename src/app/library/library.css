@@ -1,0 +1,41 @@
+.library-controls select {
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 10px;
+}
+
+.remove-button {
+  width: 100%;
+  background-color: transparent;
+  color: darkred;
+  border: 1px solid darkred;
+}
+
+.remove-button:hover {
+  background-color: darkred;
+  color: white;
+}
+
+.empty-library {
+  text-align: center;
+  background-color: white;
+  border: 1px solid #ddd6c8;
+  border-radius: 10px;
+  padding: 40px 20px;
+}
+
+.section-header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.section-header h2 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.section-header p {
+  margin-top: 15px;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
