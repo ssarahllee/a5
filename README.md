@@ -15,7 +15,8 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
    Open the project folder in a terminal. Make sure Node.js and npm are installed. Internet connection is required to retrieve book information and cover images from the Open Library API, as well as to load the custom fonts from Google Fonts.
-   Install the necessary dependencies:
+
+Install the necessary dependencies:
 
 ```bash
 npm install
@@ -52,6 +53,7 @@ Open http://localhost:4200/ in a web browser.
    https://www.w3schools.com/bootstrap5/bootstrap_cards.php
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
+   I did not consult classmates or individuals for my specific project.
 
 ## Requirements
 
