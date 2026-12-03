@@ -11,12 +11,29 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 ## Project Basics
 
 1. What framework(s) did you use?
+   I used Angular as the primary framework for developing my webapp, Bookends. I also used Bootstrap 5 to create responsive grid layouts and card components, alongside custom HTML, CSS, and TypeScript.
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
+   Open the project folder in a terminal. Make sure Node.js and npm are installed. Internet connection is required to retrieve book information and cover images from the Open Library API, as well as to load the custom fonts from Google Fonts.
+3. Install the necessary dependencies:
 
-3. How long, in hours, did it take you to complete this assignment?
+```bash
+npm install
+```
 
-4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
+2. Run the Angular development server:
+
+```bash
+npx ng serve
+```
+
+3. Open http://localhost:4200/ in a web browser.
+
+4. How long, in hours, did it take you to complete this assignment?
+   12 hours
+
+5. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
+   Previous lecture slides
    https://angular.dev/cli/new
    https://angular.dev/cli/generate/component
    https://angular.dev/tutorials/learn-angular/14-routerLink
@@ -34,7 +51,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
    https://angular.dev/api/router/RouterLinkActive
    https://www.w3schools.com/bootstrap5/bootstrap_cards.php
 
-5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
+6. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
 ## Requirements
 
@@ -57,6 +74,8 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 7. In a couple of sentences, describe what **styling** you applied to your app to differentiate it from your framework's default components. Make sure to point out your colors, font, and other CSS property.
 
 - font: Lora for website name, page headings, and book titles. DM Sans for text, navigation, buttons, text inputs, and dropdowns
+- warm color scheme: forest green, cream, white
+- borders, consistent spacing & margins, rounded corners, various font weights
 
 ### Part 2: Basic features
 
@@ -64,20 +83,28 @@ In a couple of sentences each, describe your app's ...
 
 8. re-usable components.
 
-- book card
+- book cards used in Discover & My Library pages
 
 9. pages.
 
+- Discover page
+- My Library page
+
 10. interactive feature(s).
+
+- searching, adding, removing, and updating reading statuses
 
 ### Part 3: Advanced feature
 
 11. What advanced feature did your app implement? In **about a paragraph**, describe the feature, making sure to justify how it meaningfully impacts the user experience.
 
+- Open Library API integration
+- localStorage
+
 ### Part 4: Design & accessibility
 
 12. In about a paragraph, describe the design or accessibility principle that your app demonstrates, making sure to justify both **WHY that principle mattered** to prioritize for your app specifically, and HOW that principle is demonstrated in your app's functionality.
 
+- responsive using Bootstrap & media queries, so viewable on both a laptop and mobile browser
 - preserving search results when navigating between pages, to prevent users from losing their browsing progress
-- responsive, so viewable on both a laptop and mobile browser
 - error handling: visibility of system status when an unsuccessful search happens. This helps users recover by suggesting what they should do next.
