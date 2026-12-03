@@ -90,10 +90,11 @@ In a couple of sentences each, describe your app's ...
 
 8. re-usable components.
 
-I created a reusable BookCard component that displays a book's cover image, title, author names, and publication year, so that the pages maintain consistent stling while reducing unneccesary duplicates of HTML and CSS. The component receives idividual book objects through Angular and is reused thorughout both Dicover and My Library pages. 9. pages.
+I created a reusable BookCard component that displays a book's cover image, title, author names, and publication year, so that the pages maintain consistent stling while reducing unneccesary duplicates of HTML and CSS. The component receives idividual book objects through Angular and is reused thorughout both Dicover and My Library pages.
 
-- Discover page
-- My Library page
+9. pages.
+
+Bookends consists of two pages, Discover and My Library, which users can navigate between using hte navigation bar. The Discover page allows users to search for books by title, author, or genre and add books to their personal library. My Library displays the user's saved books and allows them to manage their reading progress by changing reading statuses or removing books from their collection.
 
 10. interactive feature(s).
 
