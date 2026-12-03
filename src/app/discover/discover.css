@@ -35,3 +35,11 @@
 .search-controls select {
   width: 130px;
 }
+
+.card {
+  border: 1px solid #ddd6c8;
+}
+
+.card-body {
+  padding: 15px;
+}

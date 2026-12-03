@@ -1,22 +1,20 @@
 <div class="book">
-  @if (book.cover_i) {
-    <img
-      [src]="'https://covers.openlibrary.org/b/id/' + book.cover_i + '-M.jpg'"
-      [alt]="book.title + ' book cover'"
-    />
-  }
+  <div class="book-cover">
+    @if (book.cover_i) {
+      <img
+        [src]="'https://covers.openlibrary.org/b/id/' + book.cover_i + '-M.jpg'"
+        [alt]="book.title + ' book cover'"
+      />
+    }
+  </div>
 
   <h3>{{ book.title }}</h3>
 
   @if (book.author_name) {
-    <p>Authors:</p>
-
-    @for (author of book.author_name; track $index) {
-      <p>{{ author }}</p>
-    }
+    <p><strong>Authors:</strong> {{ book.author_name.join(', ') }}</p>
   }
 
   @if (book.first_publish_year) {
-    <p>Published: {{ book.first_publish_year }}</p>
+    <p><strong>Published:</strong> {{ book.first_publish_year }}</p>
   }
 </div>
