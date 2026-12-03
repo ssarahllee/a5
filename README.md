@@ -15,24 +15,24 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
    Open the project folder in a terminal. Make sure Node.js and npm are installed. Internet connection is required to retrieve book information and cover images from the Open Library API, as well as to load the custom fonts from Google Fonts.
-3. Install the necessary dependencies:
+   Install the necessary dependencies:
 
 ```bash
 npm install
 ```
 
-2. Run the Angular development server:
+Run the Angular development server:
 
 ```bash
 npx ng serve
 ```
 
-3. Open http://localhost:4200/ in a web browser.
+Open http://localhost:4200/ in a web browser.
 
-4. How long, in hours, did it take you to complete this assignment?
+3. How long, in hours, did it take you to complete this assignment?
    12 hours
 
-5. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
+4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
    Previous lecture slides
    https://angular.dev/cli/new
    https://angular.dev/cli/generate/component
@@ -51,7 +51,7 @@ npx ng serve
    https://angular.dev/api/router/RouterLinkActive
    https://www.w3schools.com/bootstrap5/bootstrap_cards.php
 
-6. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
+5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
 ## Requirements
 
