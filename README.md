@@ -61,7 +61,7 @@ https://www.w3schools.com/bootstrap5/bootstrap_cards.php
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 
-I did not consult classmates or individuals for my specific project.
+I consulted my previous partner to brainstorm ideas and to give each other feedback during class. She asked how she should make her multiple pages, and I received feedback on how to make my idea more complex.
 
 ## Requirements
 
