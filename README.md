@@ -11,10 +11,14 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 ## Project Basics
 
 1. What framework(s) did you use?
-   I used Angular as the primary framework for developing my webapp, Bookends. I also used Bootstrap 5 to create responsive grid layouts and card components, alongside custom HTML, CSS, and TypeScript.
+
+I used Angular as the primary framework for developing my webapp, Bookends. I also used Bootstrap 5 to create responsive grid layouts and card components, alongside custom HTML, CSS, and TypeScript.
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
-   Open the project folder in a terminal. Make sure Node.js and npm are installed. Internet connection is required to retrieve book information and cover images from the Open Library API, as well as to load the custom fonts from Google Fonts.
+
+First, unzip the submitted project folder.
+Then, open the a5 folder in Visual Studio Code. This is the roote directory containing package.json, angular.json, and the src folder.
+Open the project folder in a terminal. Make sure Node.js and npm are installed. Internet connection is required to retrieve book information and cover images from the Open Library API, as well as to load the custom fonts from Google Fonts.
 
 Install the necessary dependencies:
 
@@ -31,29 +35,32 @@ npx ng serve
 Open http://localhost:4200/ in a web browser.
 
 3. How long, in hours, did it take you to complete this assignment?
-   12 hours
+
+12 hours
 
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
-   Previous lecture slides
-   https://angular.dev/cli/new
-   https://angular.dev/cli/generate/component
-   https://angular.dev/tutorials/learn-angular/14-routerLink
-   https://openlibrary.org/dev/docs/api/search
-   https://www.typescriptlang.org/docs/handbook/2/objects.html
-   https://angular.dev/guide/http/setup
-   https://angular.dev/guide/http/making-requests
-   https://www.w3schools.com/jsref/prop_win_localstorage.asp
-   https://www.w3schools.com/tags/att_button_disabled.asp
-   https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
-   https://developer.mozilla.org/en-US/docs/Web/API/Storage/setItem
-   https://angular.dev/api/forms/NgModel
-   https://fonts.google.com/selection/embed
-   https://www.w3schools.com/css/css3_flexbox_container.asp
-   https://angular.dev/api/router/RouterLinkActive
-   https://www.w3schools.com/bootstrap5/bootstrap_cards.php
+
+Previous lecture slides
+https://angular.dev/cli/new
+https://angular.dev/cli/generate/component
+https://angular.dev/tutorials/learn-angular/14-routerLink
+https://openlibrary.org/dev/docs/api/search
+https://www.typescriptlang.org/docs/handbook/2/objects.html
+https://angular.dev/guide/http/setup
+https://angular.dev/guide/http/making-requests
+https://www.w3schools.com/jsref/prop_win_localstorage.asp
+https://www.w3schools.com/tags/att_button_disabled.asp
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+https://developer.mozilla.org/en-US/docs/Web/API/Storage/setItem
+https://angular.dev/api/forms/NgModel
+https://fonts.google.com/selection/embed
+https://www.w3schools.com/css/css3_flexbox_container.asp
+https://angular.dev/api/router/RouterLinkActive
+https://www.w3schools.com/bootstrap5/bootstrap_cards.php
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
-   I did not consult classmates or individuals for my specific project.
+
+I did not consult classmates or individuals for my specific project.
 
 ## Requirements
 
@@ -75,9 +82,7 @@ Open http://localhost:4200/ in a web browser.
 
 7. In a couple of sentences, describe what **styling** you applied to your app to differentiate it from your framework's default components. Make sure to point out your colors, font, and other CSS property.
 
-- font: Lora for website name, page headings, and book titles. DM Sans for text, navigation, buttons, text inputs, and dropdowns
-- warm color scheme: forest green, cream, white
-- borders, consistent spacing & margins, rounded corners, various font weights
+I wanted Bookends to have a warm, bookstore-inspired aesthetic, so I decided on the color scheme to consist of a warm cream background with forest green accents and white book cards. I used Lora for the website name, page headings, and book titles, and DM Sans for paragraph text, navigation, buttons, text inputs, and dropdowns. Lastly, I customized the CSS properties such as border radius, spacing & margins, rounded corners, and various font weights, to establish a consistent visual identity throughout the webapp.
 
 ### Part 2: Basic features
 
