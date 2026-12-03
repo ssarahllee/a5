@@ -100,14 +100,11 @@ Bookends consists of two pages, Discover and My Library, which users can navigat
 
 The user can select a cateogry (title, author, or genre) and enter a search term to retrieve the matching books, then add those books to their personal library from the search results. Once added, they can then change each book's reading status to Want to Read, Currently Reading, or Finished, and also remove books from the collection.
 
-- searching, adding, removing, and updating reading statuses
-
 ### Part 3: Advanced feature
 
 11. What advanced feature did your app implement? In **about a paragraph**, describe the feature, making sure to justify how it meaningfully impacts the user experience.
 
-- Open Library API integration
-- localStorage
+My primary advanced feature is the integration of the Open Library API. Rather than displaying a predefined collection of books, Bookends retrieves real book information based on the user's serch input and seleted search ategory. I used Angular's HttpClient to send API requests depending on the parameters, and the API returns information such as book titles, authors, publication years, and cover identifiers. This feature provides a more meaningful user experience becasue users can explore a large collection of books based on their own interests, rather than being limited to a fixed collection. I also implemented a storage using the browser's localStorage API. When the application is refreshed, the previously saved information is retrieved and restored. This allows the user's personal reading list to be managed over an extended period of time, so that they can maintain and keep up with their reading progress/status.
 
 ### Part 4: Design & accessibility
 
