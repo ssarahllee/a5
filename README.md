@@ -98,6 +98,8 @@ Bookends consists of two pages, Discover and My Library, which users can navigat
 
 10. interactive feature(s).
 
+The user can select a cateogry (title, author, or genre) and enter a search term to retrieve the matching books, then add those books to their personal library from the search results. Once added, they can then change each book's reading status to Want to Read, Currently Reading, or Finished, and also remove books from the collection.
+
 - searching, adding, removing, and updating reading statuses
 
 ### Part 3: Advanced feature
