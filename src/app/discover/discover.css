@@ -1,1 +1,37 @@
+.search-section {
+  text-align: center;
+  padding: 40px 20px;
+}
 
+.search-section h2 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.search-section p {
+  font-size: 20px;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.search-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.search-controls input {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-controls button {
+  padding: 15px 25px;
+}
+
+.search-controls select {
+  width: 130px;
+}

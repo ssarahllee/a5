@@ -1,25 +1,24 @@
-<h2>Discover Books</h2>
-<p>Find your next favorite book.</p>
+<section class="search-section">
+  <h2>Discover Books</h2>
+  <p><em>Find your next favorite book and build your personal reading list.</em></p>
 
-<label for="category">Search by:</label>
+  <div class="search-controls">
+    <select id="category" [(ngModel)]="bookService.searchCategory">
+      <option value="title">Title</option>
+      <option value="author">Author</option>
+      <option value="subject">Genre</option>
+    </select>
 
-<select id="category" [(ngModel)]="bookService.searchCategory">
-  <option value="title">Title</option>
-  <option value="author">Author</option>
-  <option value="subject">Genre</option>
-</select>
+    <input
+      id="search"
+      type="text"
+      placeholder="Enter a book title"
+      [(ngModel)]="bookService.searchString"
+    />
 
-<label for="search">Search:</label>
-
-<input
-  id="search"
-  type="text"
-  placeholder="Enter a book title"
-  [(ngModel)]="bookService.searchString"
-/>
-
-<button (click)="search()">Search</button>
-
+    <button (click)="search()">Search</button>
+  </div>
+</section>
 @for (book of bookService.books; track book.key) {
   <div>
     <app-book-card [book]="book"></app-book-card>
