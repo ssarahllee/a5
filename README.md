@@ -42,15 +42,15 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 6. How many assignment points do you believe you completed (replace the \*'s with your numbers)?
 
-\*/10
+11/10
 
-- \*/1 Styling
-- \*/1 Re-used Component
-- \*/1 Multiple pages
-- \*/2 Interactivity
-- \*/3 Advanced feature
-- \*/2 Use of design/ accessibility principle (1 base + 1 bonus)
-- \*/2 Overall compelling submission (1 base + 1 bonus)
+- 1/1 Styling
+- 1/1 Re-used Component
+- 1/1 Multiple pages
+- 2/2 Interactivity
+- 3/3 Advanced feature
+- 2/2 Use of design/ accessibility principle (1 base + 1 bonus)
+- 1/2 Overall compelling submission (1 base + 1 bonus)
 
 ### Part 1: Styling
 
@@ -79,3 +79,5 @@ In a couple of sentences each, describe your app's ...
 12. In about a paragraph, describe the design or accessibility principle that your app demonstrates, making sure to justify both **WHY that principle mattered** to prioritize for your app specifically, and HOW that principle is demonstrated in your app's functionality.
 
 - preserving search results when navigating between pages, to prevent users from losing their browsing progress
+- responsive, so viewable on both a laptop and mobile browser
+- error handling: visibility of system status when an unsuccessful search happens. This helps users recover by suggesting what they should do next.

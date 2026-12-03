@@ -59,3 +59,17 @@
     width: 100%;
   }
 }
+
+.no-results {
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.no-results h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.no-results p {
+  font-size: 15px;
+}

@@ -19,6 +19,12 @@
     <button (click)="search()">Search</button>
   </div>
 </section>
+@if (hasSearched && bookService.books.length == 0) {
+  <div class="no-results">
+    <h3>No books found.</h3>
+    <p>Try a different search item or category.</p>
+  </div>
+}
 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
   @for (book of bookService.books; track book.key) {
     <div class="col">

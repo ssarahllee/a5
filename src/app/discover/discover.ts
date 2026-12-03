@@ -11,6 +11,7 @@ import { BookCard } from '../components/book-card/book-card';
   templateUrl: './discover.html',
 })
 export class Discover {
+  hasSearched: boolean = false;
   constructor(public bookService: BookService) {}
 
   search() {
@@ -20,6 +21,7 @@ export class Discover {
         .subscribe((response) => {
           this.bookService.books = response.docs;
           this.bookService.saveSearch();
+          this.hasSearched = true;
         });
     }
   }
