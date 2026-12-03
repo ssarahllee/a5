@@ -17,7 +17,7 @@ I used Angular as the primary framework for developing my webapp, Bookends. I al
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
 
 First, unzip the submitted project folder.
-Then, open the a5 folder in Visual Studio Code. This is the roote directory containing package.json, angular.json, and the src folder.
+Then, open the a5 folder in Visual Studio Code. This is the root directory containing package.json, angular.json, and the src folder.
 Open the project folder in a terminal. Make sure Node.js and npm are installed. Internet connection is required to retrieve book information and cover images from the Open Library API, as well as to load the custom fonts from Google Fonts.
 
 Install the necessary dependencies:
@@ -36,7 +36,7 @@ Open http://localhost:4200/ in a web browser.
 
 3. How long, in hours, did it take you to complete this assignment?
 
-12 hours
+13 hours
 
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
 
