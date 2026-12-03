@@ -41,6 +41,7 @@ Open http://localhost:4200/ in a web browser.
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
 
 Previous lecture slides
+
 https://angular.dev/cli/new
 https://angular.dev/cli/generate/component
 https://angular.dev/tutorials/learn-angular/14-routerLink
