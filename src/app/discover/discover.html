@@ -19,15 +19,17 @@
     <button (click)="search()">Search</button>
   </div>
 </section>
-@for (book of bookService.books; track book.key) {
-  <div>
-    <app-book-card [book]="book"></app-book-card>
-    <button (click)="bookService.addBook(book)" [disabled]="bookService.isBookSaved(book)">
-      @if (bookService.isBookSaved(book)) {
-        Added to Library
-      } @else {
-        Add to Library
-      }
-    </button>
-  </div>
-}
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+  @for (book of bookService.books; track book.key) {
+    <div class="col">
+      <app-book-card [book]="book"></app-book-card>
+      <button (click)="bookService.addBook(book)" [disabled]="bookService.isBookSaved(book)">
+        @if (bookService.isBookSaved(book)) {
+          Added to Library
+        } @else {
+          Add to Library
+        }
+      </button>
+    </div>
+  }
+</div>
