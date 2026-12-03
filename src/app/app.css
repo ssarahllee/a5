@@ -3,3 +3,11 @@ main {
   margin: auto;
   padding: 20px;
 }
+
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+}

@@ -1,7 +1,17 @@
+.library-controls {
+  width: 100%;
+}
+
 .library-controls select {
   width: 100%;
   margin-top: 8px;
   margin-bottom: 10px;
+}
+
+.library-controls label {
+  display: block;
+  width: 100%;
+  font-size: 15px;
 }
 
 .remove-button {
