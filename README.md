@@ -90,9 +90,7 @@ In a couple of sentences each, describe your app's ...
 
 8. re-usable components.
 
-- book cards used in Discover & My Library pages
-
-9. pages.
+I created a reusable BookCard component that displays a book's cover image, title, author names, and publication year, so that the pages maintain consistent stling while reducing unneccesary duplicates of HTML and CSS. The component receives idividual book objects through Angular and is reused thorughout both Dicover and My Library pages. 9. pages.
 
 - Discover page
 - My Library page
